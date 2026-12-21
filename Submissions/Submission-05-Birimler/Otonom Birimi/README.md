@@ -17,28 +17,28 @@ Otonom bir sistem temelde **Algılama (Perception) → Karar Verme (Planning) �
 ## 2. Sensörler ve Sensör Füzyonu (Sensor Fusion)
 
 - Otonom sistemler çevresini nasıl görür? (Kamera, LiDAR, Radar, IMU)
-- **Örnek:** Neden tek başına kamera yetmez de yanına LiDAR veya IMU ekleriz? (Örn. Karanlıkta veya mesafe ölçümünde kamera neden yanılır?)
+- **Örnek:** Neden tek başına kamera yetmez de yanına LiDAR veya IMU ekleriz? 
 
 ---
 
 ## 3. Haritalama ve Konumlandırma (SLAM)
 
 - GPS olmayan veya hassasiyetin yetmediği yerde robot kendi yerini nasıl bilir?
-- **Örnek:** Gözleri kapalı birinin odada duvarlara dokunarak hem odanın haritasını çizmesi hem de nerede olduğunu anlaması mantığını teknik olarak açıkla.
+- Haritalandırma ve Konumlandırma nedir ve aynı anda nasıl çalışır?
 
 ---
 
 ## 4. Kontrol ve Haberleşme (Control & Comms)
 
-- Bilgisayarın aldığı karar (örn. *"Sola 15 derece dön"* veya *"Hedefe kilitlen"*) fiziksel motorlara nasıl iletilir?
-- **Örnek:** PID kontrolcü nedir, bir motorun hedef açıya sarsıntısız oturmasını nasıl sağlar?
+- Bilgisayarın aldığı karar fiziksel motorlara nasıl iletilir?
+- Bir motorun hedef açıya sarsıntısız oturmasını nasıl sağlar?
 
 ---
 
 ## Sunum Kuralı
 
 - Slaytlara uzun tanım paragrafları yazma.
-- Her başlık için şu üç soruya günlük hayattan örneklerle cevap ver:
+- Her başlık için şu üç soruya örneklerle cevap ver:
   1. **Ne işe yarar?**
   2. **Nasıl çalışır?**
-  3. **Gerçek hayatta / bizim projemizde nerede kullanılır?**
+  3. **Örnek algoritmalar veya görseller kullan**
