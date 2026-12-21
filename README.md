@@ -18,6 +18,9 @@ Bu takımda **BOŞLUK (Space) KARAKTERİ YASAKTIR.** Ayrıca her kelime **Büyü
 
 ### 1. Klasör İsmi Formatı
 Ödev klasörünüz şu formatta olmalıdır:
+- Önce atacağınız submission klasörünün içine isiminizle bir klasör açın:
+`Zuleyha-Nur-Gunes`
+- Sonra ise içerisine görevinizi şu formatta yükleyin:
 `Submission-[TaskNo]-[GorevAdi]-[Ad]-[Soyad]`
 
 * **Kural:** Kelimeler tire (`-`) ile ayrılmalı ve **her kelimenin baş harfi BÜYÜK** olmalıdır.
